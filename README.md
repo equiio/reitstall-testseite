@@ -7,6 +7,8 @@ Eine statische Test-Webseite für das equiio-Reitstallkonzept. Sie besteht aus H
 - `index.html` enthält die Startseite und Bereichsauswahl.
 - `anlage.html`, `einsteller.html`, `schulbetrieb.html`, `digitales.html` und `aktuelles.html` enthalten die Unterseiten.
 - `content/beitraege.json` enthält zentral alle Neuigkeiten.
+- `content/navigation.json` erzeugt die kompakten Kacheln auf der Startseite.
+- `content/kachel-vorlage.json` ist die Vorlage für neue Kacheln und Unterseiten.
 - `home.css`, `style.css`, `bereiche.css` und `aktuelles.css` enthalten die Gestaltung und Smartphone-Anpassungen.
 - `script.js`, `bereich-demo.js` und `aktuelles.js` enthalten die lokalen Demo-Funktionen.
 - `assets/` enthält die Bilder; Beitragsbilder liegen unter `assets/aktuelles/`.
@@ -19,6 +21,17 @@ Eine statische Test-Webseite für das equiio-Reitstallkonzept. Sie besteht aus H
 4. Für Musterinhalte `demo` auf `true` setzen; reale Beiträge erhalten `false`.
 
 Die Beiträge müssen nicht von Hand sortiert werden. `aktuelles.js` zeigt automatisch das neueste Datum oben vollständig und ältere Beiträge darunter geschlossen an. Ein neuer Beitrag kann künftig aus einem Foto und einigen Stichpunkten erstellt werden, solange Bildrechte, Inhalt und Alternativtext vor der Veröffentlichung geprüft werden.
+
+## Neue Kachel und Unterseite ergänzen
+
+1. Die neue HTML-Unterseite im bestehenden Design anlegen.
+2. `content/kachel-vorlage.json` kopieren und den neuen Eintrag in `content/navigation.json` ergänzen.
+3. `id`, kurzen `titel` (höchstens drei Wörter), `kurztext`, `link` und eine eindeutige `reihenfolge` eintragen.
+4. `symbol` ist optional. Fehlt die Datei oder das Feld, bleibt die Kachel ohne Fehler nutzbar.
+5. Nur Einträge mit `"aktiv": true` werden angezeigt. Die Reihenfolge wird automatisch aus `reihenfolge` gebildet.
+6. Unterseite, interne Links und die Kachel bei 320, 375, 390, 430, 768, 1024 und 1440 Pixel Breite prüfen.
+
+Die Startseite enthält statische Fallback-Kacheln. Sobald JavaScript verfügbar ist, werden sie durch die sortierten Einträge aus `content/navigation.json` ersetzt. So bleibt die Navigation auch bei einem Ladefehler erreichbar.
 
 ## Deployment
 
@@ -42,3 +55,4 @@ Nach der Veröffentlichung ist zuerst die IONOS-Testadresse zu kontrollieren. Gi
 ### Geschützte IONOS-Dateien
 
 Die Dateien unter `.github/workflows/` werden von IONOS Deploy Now verwaltet. Sie dürfen nicht gelöscht, verschoben oder ohne ausdrückliche Anweisung verändert werden.
+
