@@ -1,0 +1,10 @@
+{
+  "id": "paddockboxen",
+  "titel": "Paddockboxen",
+  "kurztext": "Helle Boxen mit direktem Außenbereich.",
+  "link": "paddockboxen.html",
+  "symbol": "assets/icons/paddockboxen.svg",
+  "aktiv": true,
+  "reihenfolge": 6
+}
+

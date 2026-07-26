@@ -1,0 +1,43 @@
+[
+  {
+    "id": "anlage",
+    "titel": "Anlage",
+    "kurztext": "Haltung, Bewegung und Ausstattung.",
+    "link": "anlage.html",
+    "aktiv": true,
+    "reihenfolge": 1
+  },
+  {
+    "id": "einsteller",
+    "titel": "Einsteller",
+    "kurztext": "Wichtige Informationen direkt zur Hand.",
+    "link": "einsteller.html",
+    "aktiv": true,
+    "reihenfolge": 2
+  },
+  {
+    "id": "schulbetrieb",
+    "titel": "Schulbetrieb",
+    "kurztext": "Reitlehre mit Gefühl und Verstand.",
+    "link": "schulbetrieb.html",
+    "aktiv": true,
+    "reihenfolge": 3
+  },
+  {
+    "id": "aktuelles",
+    "titel": "Aktuelles",
+    "kurztext": "Neuigkeiten, Einblicke und Geschichten.",
+    "link": "aktuelles.html",
+    "aktiv": true,
+    "reihenfolge": 4
+  },
+  {
+    "id": "reitverein",
+    "titel": "Reitverein",
+    "kurztext": "Gemeinschaft und gemeinsamer Pferdesport.",
+    "link": "https://home-5020974089.app-ionos.space/",
+    "aktiv": true,
+    "reihenfolge": 5
+  }
+]
+
